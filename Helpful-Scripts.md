@@ -10,7 +10,7 @@ A few notes about these scripts:
 1. Each of these scripts uses `send @all` so that they work well with multiboxers. This _will_ still work if you're a single-boxer, but you'll need the `send` addon enabled (it's a standard Windower addon). Alternatively, you could just remove the `send @all` portion if you'd prefer.
 1. Any toon that isn't near the intended target will not participate in the trade.
 1. Any toon that doesn't have any of the listed items will not participate in the trade.
-1. If you have more items than will fit into a single trade, the trade _will_ proceed after being limited to a valid trade size. You may need to just run the script again until it's fully completed.
+1. If you have more items than will fit into a single trade, the trade _will_ proceed after being limited to a valid trade size. You may need to just run the script again until it's fully completed. _Example: You have a handful of _all_ Rem's Tale chapters. The first trade will dump chapters 1-8; the second will dump 9-10._
 
 # Scripts
 ### BCNM Crests and Seals

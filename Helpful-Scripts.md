@@ -12,6 +12,8 @@ A few notes about these scripts:
 1. Any toon that doesn't have any of the listed items will not participate in the trade.
 1. If you have more items than will fit into a single trade, the trade _will_ proceed after being limited to a valid trade size. You may need to just run the script again until it's fully completed. _Example: You have a handful of _all_ Rem's Tale chapters. The first trade will dump chapters 1-8; the second will dump 9-10._
 
+Note that for many trade types, TradeNPC will try to automatically complete the trading process for you. For example, if you trade 3 types of seals to Shami, the addon will detect the wait prompt and periodically send enter keypresses until you exit the interaction.
+
 # Scripts
 ### BCNM Crests and Seals
 Dumps all BCNM crests and seals onto Shami.

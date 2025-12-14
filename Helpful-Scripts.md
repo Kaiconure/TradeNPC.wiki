@@ -26,7 +26,7 @@ send @all tradenpc all "Copper Voucher" Rolandienne;
 ```
 
 ### Rem's Tales
-Dumps all rem's tale chapters into Monisette. 
+Dumps all rem's tale chapters onto Monisette. 
 ```
 send @all tradenpc all "Rem's Tale Ch.1" all "Rem's Tale Ch.2" all "Rem's Tale Ch.3" all "Rem's Tale Ch.4" all "Rem's Tale Ch.5" all "Rem's Tale Ch.6" all "Rem's Tale Ch.7" all "Rem's Tale Ch.8" all "Rem's Tale Ch.9" all "Rem's Tale Ch.10" Monisette;
 ```
